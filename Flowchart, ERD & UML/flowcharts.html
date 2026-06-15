@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sophielia Aura – Flowcharts</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fdf8f4;
+      color: #2c2c2c;
+      padding: 40px 20px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: #5a3e36;
+      letter-spacing: 1px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #888;
+      margin-bottom: 50px;
+      font-size: 0.95rem;
+    }
+    .section {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      padding: 36px 32px;
+      margin-bottom: 50px;
+      max-width: 1100px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .section h2 {
+      font-size: 1.35rem;
+      color: #5a3e36;
+      margin-bottom: 6px;
+      border-left: 4px solid #c9a68a;
+      padding-left: 12px;
+    }
+    .section p {
+      color: #777;
+      font-size: 0.88rem;
+      margin-bottom: 28px;
+      padding-left: 16px;
+    }
+    .mermaid {
+      display: flex;
+      justify-content: center;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Sophielia Aura – System Flowcharts</h1>
+  <p class="subtitle">WEB2202 Web Programming &nbsp;|&nbsp; Individual Assignment Jan 2026</p>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- FLOWCHART 1: Checkout / Order Process                   -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="section">
+    <h2>Flowchart 1 — Checkout &amp; Order Process</h2>
+    <p>Covers: cart.php → form validation → shipping calculation → database transaction → reward points → order confirmation</p>
+    <div class="mermaid">
+flowchart TD
+    A([🛒 User visits cart.php]) --> B{Cart empty?}
+    B -- Yes --> C[/Show empty cart message/]
+    B -- No --> D[Display cart items & calculate subtotal]
+    D --> E{User logged in?}
+    E -- Yes --> F[Pre-fill form from users table]
+    E -- No --> G[User fills form manually]
+    F --> H[/Checkout form: name, email, phone, address/]
+    G --> H
+    H --> I([User submits form — POST])
+    I --> J{Validate all fields}
+    J -- Invalid --> K[/Show validation errors/]
+    K --> H
+    J -- Valid --> L{Subtotal ≥ RM 150?}
+    L -- Yes --> M[Shipping = FREE]
+    L -- No --> N[Shipping = RM 8.00]
+    M --> O[Calculate total = subtotal + shipping]
+    N --> O
+    O --> P[(BEGIN DB Transaction)]
+    P --> Q[(INSERT INTO orders\ncustomer info + total)]
+    Q --> R[Get lastInsertId → order ID]
+    R --> S[(INSERT INTO order_items\nfor each cart item)]
+    S --> T{User logged in?}
+    T -- Yes --> U[(UPDATE users\nreward_points += floor of total)]
+    T -- No --> V[Skip reward points]
+    U --> W[(COMMIT Transaction)]
+    V --> W
+    W --> X[Clear $_SESSION cart]
+    X --> Y[/Show order receipt & confirmation/]
+    Y --> Z([✅ Order Complete])
+
+    style A fill:#f5e6d3,stroke:#c9a68a,color:#2c2c2c
+    style Z fill:#d4edda,stroke:#82c98a,color:#2c2c2c
+    style C fill:#fff3cd,stroke:#ffc107,color:#2c2c2c
+    style K fill:#f8d7da,stroke:#f5a5a5,color:#2c2c2c
+    style P fill:#d1ecf1,stroke:#88c4d4,color:#2c2c2c
+    style Q fill:#d1ecf1,stroke:#88c4d4,color:#2c2c2c
+    style S fill:#d1ecf1,stroke:#88c4d4,color:#2c2c2c
+    style U fill:#d1ecf1,stroke:#88c4d4,color:#2c2c2c
+    style W fill:#d1ecf1,stroke:#88c4d4,color:#2c2c2c
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- FLOWCHART 2: User Authentication Flow                   -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="section">
+    <h2>Flowchart 2 — User Authentication Flow</h2>
+    <p>Covers: register.php (validation + bcrypt) → login.php (session management) → role-based redirect → session timeout → logout</p>
+    <div class="mermaid">
+flowchart TD
+    A([👤 New User — register.php]) --> B[/Fill: name, email, phone,\naddress, password/]
+    B --> C{Validate fields\nserver-side}
+    C -- Fails --> D[/Show errors/]
+    D --> B
+    C -- Passes --> E{Email already\nexists in DB?}
+    E -- Yes --> F[/Show duplicate email error/]
+    F --> B
+    E -- No --> G[Hash password\npassword_hash — bcrypt]
+    G --> H[(INSERT INTO users\nrole = 'user')]
+    H --> I([Redirect to login.php])
+
+    I --> J[/Enter email + password/]
+    J --> K[(SELECT user\nWHERE email = ?)]
+    K --> L{User found\nin DB?}
+    L -- No --> M[/Show: Invalid credentials/]
+    M --> J
+    L -- Yes --> N{password_verify\nmatches hash?}
+    N -- No --> M
+    N -- Yes --> O[session_regenerate_id\nprevent session fixation]
+    O --> P[Set session vars:\nuser_id, name, email,\nrole, last_activity]
+    P --> Q{role = admin?}
+    Q -- Yes --> R([Redirect to admin.php])
+    Q -- No --> S([Redirect to dashboard.php])
+
+    subgraph SESSION ["🔒 Session Timeout — Every Protected Page"]
+        T{time since\nlast_activity\n> 1800s?} -- Yes --> U[session_unset\nsession_destroy]
+        U --> V([Redirect to login.php])
+        T -- No --> W[Update last_activity]
+    end
+
+    subgraph LOGOUT ["🚪 Logout — logout.php"]
+        X[session_unset] --> Y[session_destroy]
+        Y --> Z([Redirect to login.php])
+    end
+
+    style A fill:#f5e6d3,stroke:#c9a68a,color:#2c2c2c
+    style I fill:#f5e6d3,stroke:#c9a68a,color:#2c2c2c
+    style R fill:#d4edda,stroke:#82c98a,color:#2c2c2c
+    style S fill:#d4edda,stroke:#82c98a,color:#2c2c2c
+    style V fill:#f8d7da,stroke:#f5a5a5,color:#2c2c2c
+    style Z fill:#f8d7da,stroke:#f5a5a5,color:#2c2c2c
+    style D fill:#fff3cd,stroke:#ffc107,color:#2c2c2c
+    style F fill:#fff3cd,stroke:#ffc107,color:#2c2c2c
+    style M fill:#fff3cd,stroke:#ffc107,color:#2c2c2c
+    style H fill:#d1ecf1,stroke:#88c4d4,color:#2c2c2c
+    style K fill:#d1ecf1,stroke:#88c4d4,color:#2c2c2c
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- FLOWCHART 3: Complete User Journey                      -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="section">
+    <h2>Flowchart 3 — Complete User Journey</h2>
+    <p>Covers: full flow from landing page → browse → cart → checkout, branching for guest vs. logged-in users and admin access</p>
+    <div class="mermaid">
+flowchart TD
+    A([🏠 index.php — Homepage]) --> B{Where does\nuser navigate?}
+
+    B -- Browse --> C[shop.php\nProduct Catalog]
+    B -- About --> D[/about.php/]
+    B -- Contact --> E[/contact.php/]
+    B -- Login --> F[login.php]
+    B -- Register --> G[register.php]
+
+    C --> H{Filter by\ncategory?}
+    H -- Yes --> I[/Show filtered products\nOutfits / Bags / Accessories/]
+    H -- No --> J[/Show all 18 products/]
+    I --> K[User clicks Add to Cart]
+    J --> K
+    K --> L[cart_actions.php\nPOST action=add]
+    L --> M{Qty already\nat limit — 10?}
+    M -- Yes --> N[/Show max qty warning/]
+    M -- No --> O[Increment qty in\n$_SESSION cart]
+    N --> C
+    O --> P[Redirect: shop.php?added=1]
+    P --> C
+
+    C --> Q[User clicks Cart icon]
+    Q --> R[cart.php]
+    R --> S{Cart\nempty?}
+    S -- Yes --> T[/Show empty cart state/]
+    S -- No --> U[Display items,\nsubtotal, shipping]
+
+    U --> V{User logged in?}
+    V -- No --> W[/Guest fills checkout form/]
+    V -- Yes --> X[/Form pre-filled\nfrom user profile/]
+    W --> Y[Submit order]
+    X --> Y
+    Y --> Z{Validation\npasses?}
+    Z -- No --> AA[/Show form errors/]
+    AA --> W
+    Z -- Yes --> AB[Process & save order\nto DB]
+    AB --> AC{Logged in?}
+    AC -- Yes --> AD[Award reward points]
+    AC -- No --> AE[No points awarded]
+    AD --> AF[/Show order receipt/]
+    AE --> AF
+    AF --> AG([✅ Order Complete])
+
+    G --> F
+    F --> AH{Login\nsuccess?}
+    AH -- No --> F
+    AH -- Yes --> AI{Role?}
+    AI -- user --> AJ[dashboard.php\nProfile + Orders + Points]
+    AI -- admin --> AK[admin.php\nManage Users & Orders]
+
+    AJ --> AL{Action?}
+    AL -- Edit Profile --> AM[Update name, phone, address]
+    AL -- Change Password --> AN[Verify current → update]
+    AL -- Shop --> C
+    AL -- Logout --> AO([logout.php\n→ login.php])
+
+    AK --> AP{Action?}
+    AP -- Edit User --> AQ[admin_edit_user.php\nChange role, points, password]
+    AP -- Delete User --> AR[DELETE user from DB]
+    AP -- Delete Order --> AS[DELETE order from DB]
+    AP -- Logout --> AO
+
+    style A fill:#f5e6d3,stroke:#c9a68a,color:#2c2c2c
+    style AG fill:#d4edda,stroke:#82c98a,color:#2c2c2c
+    style AO fill:#f8d7da,stroke:#f5a5a5,color:#2c2c2c
+    style T fill:#fff3cd,stroke:#ffc107,color:#2c2c2c
+    style N fill:#fff3cd,stroke:#ffc107,color:#2c2c2c
+    style AA fill:#fff3cd,stroke:#ffc107,color:#2c2c2c
+    style AB fill:#d1ecf1,stroke:#88c4d4,color:#2c2c2c
+    style AK fill:#e8d5f5,stroke:#b07fd4,color:#2c2c2c
+    style AJ fill:#d4edda,stroke:#82c98a,color:#2c2c2c
+    </div>
+  </div>
+
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: 'base',
+      themeVariables: {
+        primaryColor: '#f5e6d3',
+        primaryTextColor: '#2c2c2c',
+        primaryBorderColor: '#c9a68a',
+        lineColor: '#5a3e36',
+        secondaryColor: '#fff8f2',
+        tertiaryColor: '#fdf8f4',
+        fontFamily: 'Segoe UI, sans-serif',
+        fontSize: '14px'
+      },
+      flowchart: {
+        curve: 'basis',
+        padding: 20
+      }
+    });
+  </script>
+</body>
+</html>

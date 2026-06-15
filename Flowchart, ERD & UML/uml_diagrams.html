@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sophielia Aura – UML Diagrams</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fdf8f4;
+      color: #2c2c2c;
+      padding: 40px 20px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: #5a3e36;
+      letter-spacing: 1px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #888;
+      margin-bottom: 50px;
+      font-size: 0.95rem;
+    }
+    .section {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      padding: 36px 32px;
+      margin-bottom: 50px;
+      width: 98vw;
+      max-width: 98vw;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .section h2 {
+      font-size: 1.35rem;
+      color: #5a3e36;
+      margin-bottom: 6px;
+      border-left: 4px solid #c9a68a;
+      padding-left: 12px;
+    }
+    .section p {
+      color: #777;
+      font-size: 0.88rem;
+      margin-bottom: 28px;
+      padding-left: 16px;
+    }
+    .mermaid {
+      display: flex;
+      justify-content: center;
+      overflow-x: auto;
+      width: 100%;
+    }
+    .mermaid svg {
+      min-width: 900px;
+      width: 100% !important;
+      height: auto !important;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Sophielia Aura – UML Diagrams</h1>
+  <p class="subtitle">WEB2202 Web Programming &nbsp;|&nbsp; Individual Assignment Jan 2026</p>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- UML 1: Use Case Diagram                                 -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="section">
+    <h2>UML 1 — Use Case Diagram</h2>
+    <p>Shows the three actors (Guest, Registered User, Admin) and their interactions with the Sophielia Aura system.</p>
+    <div class="mermaid">
+flowchart TB
+    Guest(["👤 Guest"])
+    User(["👤 Registered User"])
+    Admin(["👤 Admin"])
+
+    subgraph SYS ["⬡  Sophielia Aura System"]
+        direction LR
+
+        subgraph PUBLIC ["🌐 Public Access"]
+            direction TB
+            UC1(["Browse Products"])
+            UC2(["Filter by Category"])
+            UC3(["Add to Cart"])
+            UC4(["View Cart"])
+            UC5(["Guest Checkout"])
+            UC6(["Register"])
+            UC7(["Login"])
+        end
+
+        subgraph MEMBER ["🔐 Registered User Access"]
+            direction TB
+            UC8(["Logged-in Checkout + Earn Reward Points"])
+            UC9(["View Dashboard"])
+            UC10(["Edit Profile"])
+            UC11(["Change Password"])
+            UC12(["View Order History"])
+            UC13(["Logout"])
+        end
+
+        subgraph ADMINP ["🛠️ Admin Access"]
+            direction TB
+            UC14(["View All Users"])
+            UC15(["Edit User Role / Points / Password"])
+            UC16(["Delete User"])
+            UC17(["View All Orders"])
+            UC18(["Delete Order"])
+        end
+    end
+
+    Guest --- UC1
+    Guest --- UC2
+    Guest --- UC3
+    Guest --- UC4
+    Guest --- UC5
+    Guest --- UC6
+    Guest --- UC7
+
+    User --- UC1
+    User --- UC2
+    User --- UC3
+    User --- UC4
+    User --- UC8
+    User --- UC9
+    User --- UC10
+    User --- UC11
+    User --- UC12
+    User --- UC13
+
+    Admin --- UC14
+    Admin --- UC15
+    Admin --- UC16
+    Admin --- UC17
+    Admin --- UC18
+    Admin --- UC13
+
+    style Guest fill:#f5e6d3,stroke:#c9a68a,color:#2c2c2c,font-weight:bold
+    style User  fill:#d4edda,stroke:#82c98a,color:#2c2c2c,font-weight:bold
+    style Admin fill:#e8d5f5,stroke:#b07fd4,color:#2c2c2c,font-weight:bold
+    style PUBLIC fill:#fffdf8,stroke:#c9a68a,stroke-width:2px
+    style MEMBER fill:#f0fff4,stroke:#82c98a,stroke-width:2px
+    style ADMINP fill:#f8f0ff,stroke:#b07fd4,stroke-width:2px
+    style SYS   fill:#fdf8f4,stroke:#5a3e36,stroke-width:3px
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- UML 2: Class Diagram                                    -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="section">
+    <h2>UML 2 — Class Diagram</h2>
+    <p>Shows the domain model: entities, attributes, methods, and relationships derived from the PHP codebase and database schema.</p>
+    <div class="mermaid">
+classDiagram
+    class Database {
+        -pdo : PDO$
+        -Database()
+        +getConnection()$ PDO
+    }
+
+    class User {
+        +id : int
+        +full_name : string
+        +email : string
+        +password : string
+        +phone : string
+        +address : string
+        +role : string
+        +reward_points : int
+        +created_at : timestamp
+        +register() bool
+        +login() bool
+        +updateProfile() bool
+        +changePassword() bool
+        +awardPoints(amount) void
+    }
+
+    class Order {
+        +id : int
+        +user_id : int
+        +customer_name : string
+        +customer_email : string
+        +customer_contact : string
+        +delivery_address : string
+        +total_amount : float
+        +created_at : timestamp
+        +place() bool
+        +delete() bool
+    }
+
+    class OrderItem {
+        +id : int
+        +order_id : int
+        +product_name : string
+        +unit_price : float
+        +quantity : int
+    }
+
+    class Product {
+        +name : string
+        +key : string
+        +category : string
+        +price : float
+        +color : string
+        +getAll() array$
+        +getByCategory(cat) array$
+    }
+
+    class Cart {
+        -items : array
+        +add(productKey, qty) void
+        +remove(productKey) void
+        +update(productKey, qty) void
+        +clear() void
+        +getTotal() float
+        +getCount() int
+        +applyShipping() float
+    }
+
+    class SessionManager {
+        +SESSION_TIMEOUT : int$
+        +checkSessionTimeout() void$
+        +isLoggedIn() bool$
+        +isAdmin() bool$
+        +requireLogin() void$
+        +requireAdmin() void$
+    }
+
+    Database <.. User        : uses
+    Database <.. Order       : uses
+    Database <.. OrderItem   : uses
+    User "1" --> "0..*" Order      : places
+    Order "1" *-- "1..*" OrderItem : contains
+    Cart "0..*" ..> Product        : references
+    SessionManager ..> User        : validates
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- UML 3: Sequence Diagram — Checkout Process              -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="section">
+    <h2>UML 3 — Sequence Diagram (Checkout Process)</h2>
+    <p>Shows the interaction between the user, cart.php, session, and the database during a complete checkout flow.</p>
+    <div class="mermaid">
+sequenceDiagram
+    actor User
+    participant cart.php
+    participant Session
+    participant Database
+
+    User->>cart.php: GET /cart.php
+    cart.php->>Session: Read $_SESSION['cart']
+    Session-->>cart.php: Cart items array
+
+    alt User is logged in
+        cart.php->>Database: SELECT * FROM users WHERE id = user_id
+        Database-->>cart.php: User profile data
+        cart.php-->>User: Display cart + pre-filled checkout form
+    else Guest user
+        cart.php-->>User: Display cart + empty checkout form
+    end
+
+    User->>cart.php: POST checkout form (name, email, phone, address)
+
+    cart.php->>cart.php: Validate fields (name, email, phone, address)
+
+    alt Validation fails
+        cart.php-->>User: Show validation errors
+    else Validation passes
+        cart.php->>cart.php: Calculate subtotal from cart items
+        cart.php->>cart.php: Apply shipping (free if ≥ RM150, else RM8)
+        cart.php->>cart.php: Calculate total = subtotal + shipping
+
+        cart.php->>Database: BEGIN TRANSACTION
+        cart.php->>Database: INSERT INTO orders (user_id, name, email, phone, address, total)
+        Database-->>cart.php: Return order_id (lastInsertId)
+
+        loop For each cart item
+            cart.php->>Database: INSERT INTO order_items (order_id, product_name, price, qty)
+        end
+
+        alt User is logged in
+            cart.php->>Database: UPDATE users SET reward_points = reward_points + floor(total)
+        end
+
+        cart.php->>Database: COMMIT TRANSACTION
+        Database-->>cart.php: Success
+
+        cart.php->>Session: Unset $_SESSION['cart']
+        cart.php-->>User: Show order receipt & confirmation
+    end
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- UML 4: Sequence Diagram — Login / Auth                  -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="section">
+    <h2>UML 4 — Sequence Diagram (User Authentication)</h2>
+    <p>Shows the login sequence including session regeneration, role-based redirect, and session timeout enforcement.</p>
+    <div class="mermaid">
+sequenceDiagram
+    actor User
+    participant login.php
+    participant session_check.php
+    participant Database
+
+    User->>login.php: POST email + password
+
+    login.php->>Database: SELECT id, full_name, password, role FROM users WHERE email = ?
+    Database-->>login.php: User record (or empty)
+
+    alt User not found
+        login.php-->>User: Show "Invalid credentials" error
+    else User found
+        login.php->>login.php: password_verify(input, hash)
+
+        alt Password mismatch
+            login.php-->>User: Show "Invalid credentials" error
+        else Password correct
+            login.php->>login.php: session_regenerate_id(true)
+            login.php->>login.php: Set $_SESSION[user_id, user_name, user_email, user_role, last_activity]
+
+            alt role = admin
+                login.php-->>User: Redirect to admin.php
+            else role = user
+                login.php-->>User: Redirect to dashboard.php
+            end
+        end
+    end
+
+    Note over User, session_check.php: On every protected page load
+
+    User->>session_check.php: Page request (dashboard / admin)
+    session_check.php->>session_check.php: time() - last_activity > 1800s?
+
+    alt Session expired
+        session_check.php->>session_check.php: session_unset() + session_destroy()
+        session_check.php-->>User: Redirect to login.php?timeout=1
+    else Session valid
+        session_check.php->>session_check.php: Update last_activity = time()
+        session_check.php-->>User: Allow page access
+    end
+
+    Note over User, login.php: Logout
+
+    User->>login.php: Click Logout → logout.php
+    login.php->>login.php: session_unset() + session_destroy()
+    login.php-->>User: Redirect to login.php
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- UML 5: ER Diagram                                       -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="section">
+    <h2>UML 5 — Entity Relationship Diagram (Database Schema)</h2>
+    <p>Shows the three database tables (users, orders, order_items) and their relationships from sophielia_shop.sql.</p>
+    <div class="mermaid">
+erDiagram
+    USERS {
+        int         id              PK
+        varchar100  full_name
+        varchar150  email           UK
+        varchar255  password
+        varchar20   phone
+        text        address
+        enum        role
+        int         reward_points
+        timestamp   created_at
+    }
+
+    ORDERS {
+        int         id              PK
+        int         user_id         FK
+        varchar100  customer_name
+        varchar150  customer_email
+        varchar20   customer_contact
+        text        delivery_address
+        decimal     total_amount
+        timestamp   created_at
+    }
+
+    ORDER_ITEMS {
+        int         id              PK
+        int         order_id        FK
+        varchar255  product_name
+        decimal     unit_price
+        int         quantity
+    }
+
+    USERS ||--o{ ORDERS      : "places (user_id → SET NULL on delete)"
+    ORDERS ||--|{ ORDER_ITEMS : "contains (CASCADE on delete)"
+    </div>
+  </div>
+
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: 'base',
+      themeVariables: {
+        primaryColor: '#f5e6d3',
+        primaryTextColor: '#2c2c2c',
+        primaryBorderColor: '#c9a68a',
+        lineColor: '#5a3e36',
+        secondaryColor: '#fff8f2',
+        tertiaryColor: '#fdf8f4',
+        fontFamily: 'Segoe UI, sans-serif',
+        fontSize: '14px'
+      },
+      flowchart: { curve: 'basis', padding: 20 },
+      sequence: { actorMargin: 80, messageMargin: 40 }
+    });
+  </script>
+</body>
+</html>

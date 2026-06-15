@@ -1,0 +1,241 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram name="Page-1" id="w3BmjHvvM7RCkUln3Yg-">
+    <mxGraphModel dx="849" dy="563" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dD0sukX6nyBZp27fJSAn-32" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;User visits cart.php&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Show empty cart message&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="90" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-35" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-37" connectable="0" parent="dD0sukX6nyBZp27fJSAn-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
+          <mxGeometry relative="1" x="0.1674" y="-2" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Cart empty?&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="115" x="277.5" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-39" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Display cart items &amp;amp; calculate subtotal&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="260" x="370" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-41" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-10" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-42" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-43" connectable="0" parent="dD0sukX6nyBZp27fJSAn-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="0.297" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-9" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;User logged in?&lt;/span&gt;" vertex="1">
+          <mxGeometry height="90" width="120" x="440" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-44" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;User fills form manually&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="180" x="270" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-45" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dD0sukX6nyBZp27fJSAn-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Pre-fill form from users table&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="180" x="555" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-47" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-12" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Checkout form: name, email, phone, address&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="320" x="340" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-48" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;User submits form — POST&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="190" x="595" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-49" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-14" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-51" connectable="0" parent="dD0sukX6nyBZp27fJSAn-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Invalid&amp;nbsp;" vertex="1">
+          <mxGeometry relative="1" x="-0.1968" y="2" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-50" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-52" connectable="0" parent="dD0sukX6nyBZp27fJSAn-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Valid" vertex="1">
+          <mxGeometry relative="1" x="-0.4" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-14" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Validate all fields&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="120" x="630" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-46" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="850" />
+              <mxPoint x="430" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-16" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Show validation errors&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="180" x="340" y="1085" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-53" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-55" connectable="0" parent="dD0sukX6nyBZp27fJSAn-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
+          <mxGeometry relative="1" x="0.2667" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-54" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-56" connectable="0" parent="dD0sukX6nyBZp27fJSAn-54" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="0.2857" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-17" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Subtotal ≥ RM 150?&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="150" x="615" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-57" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-18" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Shipping = RM 8.00&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="525" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-60" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-19" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Shipping = FREE&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="735" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-62" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Calculate total = subtotal + shipping&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="240" x="570" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-63" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-21" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;BEGIN DB Transaction&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="180" x="600" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-64" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-22" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;INSERT INTO orders&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; margin: 0px; padding: 0px; caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;customer info + total&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="180" x="600" y="1550" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-65" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Get lastInsertId → order ID&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="205" x="587.5" y="1680" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-66" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-24" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;INSERT INTO order_items&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; margin: 0px; padding: 0px; caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;for each cart item&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="180" x="600" y="1780" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-67" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-25" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-26">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="585" y="2100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-76" connectable="0" parent="dD0sukX6nyBZp27fJSAn-67" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.6049" y="2" as="geometry">
+            <mxPoint x="-14" y="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-68" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-25" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-70" connectable="0" parent="dD0sukX6nyBZp27fJSAn-68" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="0.214" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-25" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;User logged in?&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="135" x="622.5" y="1920" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Skip reward points&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="120" x="525" y="2075" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-72" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="810" y="2170" />
+              <mxPoint x="690" y="2170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-27" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;UPDATE users&lt;/span&gt;&lt;br style=&quot;box-sizing: border-box; margin: 0px; padding: 0px; caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;reward_points += floor of total&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="190" x="715" y="2060" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-73" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-29" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-28" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;COMMIT Transaction&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="165" x="607.5" y="2220" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-74" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Clear $_SESSION cart&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="175" x="602.5" y="2340" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-75" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="dD0sukX6nyBZp27fJSAn-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-30" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Show order receipt &amp;amp; confirmation&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="262.5" x="558.75" y="2430" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;caret-color: rgb(44, 44, 44); color: rgb(44, 44, 44); font-family: &amp;quot;Segoe UI&amp;quot;, sans-serif; font-size: 14px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Order Complete&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="630" y="2520" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-33" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.557;entryY=0.05;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="dD0sukX6nyBZp27fJSAn-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-36" connectable="0" parent="dD0sukX6nyBZp27fJSAn-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.0484" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dD0sukX6nyBZp27fJSAn-77" edge="1" parent="1" source="dD0sukX6nyBZp27fJSAn-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="dD0sukX6nyBZp27fJSAn-28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="585" y="2170" />
+              <mxPoint x="690" y="2170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
